@@ -28,8 +28,6 @@ Calculated monthly counts of observations meeting a minimum forecast wind-speed 
 The processed data will be used to investigate:
 Seasonal patterns in fishermen warnings.
 
-Differences in warning frequency across selected coastal districts.
-
+- Differences in warning frequency across selected coastal districts.
 The potential number of fishing days disrupted by adverse weather.
-
 The possible livelihood and income implications for small-scale fishing communities.
