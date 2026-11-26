@@ -5,3 +5,31 @@
 - Collected IMD fishermen-warning bulletins for 2025, one every 5 days (each bulletin covers 4–5 days).
 - Coded every day of 2025 by district: warning yes/no, sea areas, wind speed. Built the warning log spreadsheet.
 - First results: Thoothukudi and Ramanathapuram had warnings on 51% of covered days, Nagapattinam on 20%.
+
+*26 Nov 2026*
+- Data Cleaning and Organisation
+Organised daily IMD fishermen-warning observations into a structured dataset.
+Standardised relevant variables, including warning status, forecast minimum and maximum wind speeds, and wind gusts.
+Organised observations chronologically by date.
+
+- District-Level Variable Construction
+Created binary indicator variables (1/0) to identify whether the following districts were mentioned in daily fishermen-warning bulletins:
+Nagapattinam
+Ramanathapuram
+Thoothukudi
+
+- Monthly Aggregation
+Created a numerical month variable (1–12) to facilitate monthly analysis.
+Used Google Sheets COUNTIFS formulas to calculate monthly warning frequencies.
+Developed a monthly summary to compare warning patterns across the three selected districts.
+Calculated monthly counts of observations meeting a minimum forecast wind-speed threshold of 45 kmph.
+
+- Preliminary Research Direction
+The processed data will be used to investigate:
+Seasonal patterns in fishermen warnings.
+
+Differences in warning frequency across selected coastal districts.
+
+The potential number of fishing days disrupted by adverse weather.
+
+The possible livelihood and income implications for small-scale fishing communities.
