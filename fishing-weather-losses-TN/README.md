@@ -31,3 +31,9 @@ Seasonal patterns in fishermen warnings.
 - Differences in warning frequency across selected coastal districts.
 The potential number of fishing days disrupted by adverse weather.
 The possible livelihood and income implications for small-scale fishing communities.
+
+27 Nov 2026
+
+- Built 01_clean.do: imported IMD data, renamed variables, classified warning severity (cyclone 7, strong 33, moderate 143).
+- Built 02_describe.do: monthly warning days by district; exported table and chart.
+- Finding: the Gulf of Mannar zone peaks June–October (29 days in September); Nagapattinam peaks in September (17).
