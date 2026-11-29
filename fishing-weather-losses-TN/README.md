@@ -32,8 +32,15 @@ Seasonal patterns in fishermen warnings.
 The potential number of fishing days disrupted by adverse weather.
 The possible livelihood and income implications for small-scale fishing communities.
 
-27 Nov 2026
+*27 Nov 2026*
 
 - Built 01_clean.do: imported IMD data, renamed variables, classified warning severity (cyclone 7, strong 33, moderate 143).
 - Built 02_describe.do: monthly warning days by district; exported table and chart.
 - Finding: the Gulf of Mannar zone peaks June–October (29 days in September); Nagapattinam peaks in September (17).
+
+*28 Nov 2026 and 29 Nov 2026*
+- Wrote do-files 01–07 (cleaning, monthly patterns, spells, income loss,
+  payment design, Monte Carlo simulation, optional logit)
+- Named the payment rule: Severity-Duration Trigger
+- Added crew size and crew wage loss (CMFRI Puducherry 2026)
+
