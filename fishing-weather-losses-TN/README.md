@@ -56,3 +56,5 @@ The possible livelihood and income implications for small-scale fishing communit
 - Wrote limitations and added Kanyakumari (Comorin zone, west-coast ban 1 Jun–31 Jul) as a scope note
 - drafted the entire policy brief
 
+  *Final Policy draft moved to Policy proposal file in the Research_profile repository*
+
