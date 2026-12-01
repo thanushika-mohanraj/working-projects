@@ -44,3 +44,15 @@ The possible livelihood and income implications for small-scale fishing communit
 - Named the payment rule: Severity-Duration Trigger
 - Added crew size and crew wage loss (CMFRI Puducherry 2026)
 
+*30 Nov 2026*
+- Set research question and six hypotheses (H1–H6)
+- Fixed 02_describe.do graph (removed duplicate Gulf of Mannar bars; Ramanathapuram and Thoothukudi have identical warnings)
+- Formalised the income-loss model: L = (S + m·M) × f × y, split into owner, crew and household loss
+- Built the Severity-Duration Trigger model and compared waiting thresholds k = 1–7 (cost vs coverage vs targeting)
+- Finding: 88% (GoM) and 78% (north) of warning days fall in spells of 3+ days, so the 3-day wait excludes few days
+
+*1 Dec 2026*
+- Ran 06_simulation.do in Stata: layered delivery wins 60.4% of scenarios (A 61.1, B 52.0, C 64.0 per ₹100); stay-ashore rate on moderate days is the main driver (beta 0.76)
+- Wrote limitations and added Kanyakumari (Comorin zone, west-coast ban 1 Jun–31 Jul) as a scope note
+- drafted the entire policy brief
+
